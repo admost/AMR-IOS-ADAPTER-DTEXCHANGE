@@ -3,6 +3,10 @@
 Changelog for AMRAdapterDTExchange 
 Fyber_Marketplace_SDK [changelog](https://developer.digitalturbine.com/hc/en-us/articles/360010922578-Marketplace-iOS-Changelog)
 
+## [8.5.1] - 2026-10-23
+### Updated
+- Official release for Fyber_Marketplace_SDK 8.5.1
+
 ## [8.5.0] - 2026-09-25
 ### Updated
 - Offical release for Fyber_Marketplace_SDK 8.5.0
