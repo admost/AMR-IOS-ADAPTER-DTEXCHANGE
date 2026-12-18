@@ -3,6 +3,10 @@
 Changelog for AMRAdapterDTExchange 
 Fyber_Marketplace_SDK [changelog](https://developer.digitalturbine.com/hc/en-us/articles/360010922578-Marketplace-iOS-Changelog)
 
+## [8.5.4] - 2026-12-18
+### Updated
+- Official release for DTExchangeSDK 8.5.4 (Swift Package Manager only; CocoaPods trunk is read-only and Fyber_Marketplace_SDK 8.5.4 is not on CocoaPods)
+
 ## [8.5.2] - 2026-11-09
 ### Updated
 - Official release for Fyber_Marketplace_SDK 8.5.2

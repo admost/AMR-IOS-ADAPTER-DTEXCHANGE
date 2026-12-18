@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git", from: "8.5.2")
+        .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git", from: "8.5.4")
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterDTExchangeLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-DTEXCHANGE/releases/download/8.5.2/AMRAdapterFyber.xcframework.zip",
-            checksum: "6ede866996063a2c109d42cf34ba9735d0e41620c7e362e224aa46ec9dffaa5a"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-DTEXCHANGE/releases/download/8.5.4/AMRAdapterFyber.xcframework.zip",
+            checksum: "8e4ea6fcb8d98142e5891ce9d246421a6dee8220b1b14c041c08d29e0bef60f7"
         )
     ]
 )
